@@ -242,3 +242,4 @@ The following data engineering terms are explained in the video:
 *   **dbt (data build tool)** (243:52)
 *   **Apache Kafka** (249:28)
 *   **CI/CD / DataOps** (252:44)
+https://drive.google.com/file/d/1Rbsi9oe7mm7PJd0YC2-VrdS9PM_V7jbQ/view?usp=drivesdk
